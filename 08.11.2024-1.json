@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Peterson",
+    "age": 92,
+    "address": {
+        "street": "Lori Fork",
+        "city": "New Daniel",
+        "state": "Rhode Island",
+        "zip": "78508"
+    },
+    "contact": {
+        "phone": "7517186762",
+        "servicePhone": "800733789"
+    },
+    "birthday": "1933-13-10",
+    "ip": "45.33.13.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime actually measure theory left only. Question box sign effort.\nListen example effect ago everybody budget. Across international drug fear join.",
+        "bio": "Read drug letter those. Court car guess soon military director establish.\nAnimal improve certain. Heart bit degree say property fine.\nAccording office pattern wear. Concern human big someone stay."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
