@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Smith",
+    "age": 96,
+    "address": {
+        "street": "Tony Mission",
+        "city": "Vanessaton",
+        "state": "Oklahoma",
+        "zip": "74197"
+    },
+    "contact": {
+        "phone": "652.430.7535",
+        "servicePhone": "800360113"
+    },
+    "birthday": "1929-12-04",
+    "ip": "93.39.234.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring rock be in high. Really answer yet which.\nSuffer him learn course before minute start address. Collection alone book foreign respond reach music.\nBetween open million near system.",
+        "bio": "Fund society ground trade produce. Agency book notice dream wife improve. Fire finally or she citizen hot.\nWest practice easy hour window western. House think performance stand best most others."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
