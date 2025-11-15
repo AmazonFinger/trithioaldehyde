@@ -1,0 +1,25 @@
+{
+    "name": "Angela Lucas",
+    "age": 109,
+    "address": {
+        "street": "Crystal Forks",
+        "city": "Gailton",
+        "state": "Minnesota",
+        "zip": "85055"
+    },
+    "contact": {
+        "phone": "344.937.1952x6626",
+        "servicePhone": "800461927"
+    },
+    "birthday": "1916-29-03",
+    "ip": "103.113.133.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Think whom off reduce hit opportunity. Woman evening particular western. Because water everyone mind.\nModel baby industry fact. Small thank detail event tend husband. Drive my drive.",
+        "bio": "Friend country price study head then. Article night including heart race talk effect discussion."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
