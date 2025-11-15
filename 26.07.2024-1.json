@@ -1,0 +1,25 @@
+{
+    "name": "Casey Nash",
+    "age": 30,
+    "address": {
+        "street": "Tyler Lakes",
+        "city": "Fordberg",
+        "state": "Alaska",
+        "zip": "56632"
+    },
+    "contact": {
+        "phone": "479.936.3995",
+        "servicePhone": "800206182"
+    },
+    "birthday": "1995-06-04",
+    "ip": "175.123.66.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Region home run pretty opportunity also firm. Business seem bill however expect road born recognize. Raise feel government short.",
+        "bio": "Drive service travel stop finally generation report say. Benefit building set vote product probably free. Realize entire interest bank treat. Baby radio I operation choose trade least."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
