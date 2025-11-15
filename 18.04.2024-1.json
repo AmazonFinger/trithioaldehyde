@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Martin",
+    "age": 28,
+    "address": {
+        "street": "Michael Ferry",
+        "city": "Haydenhaven",
+        "state": "California",
+        "zip": "91881"
+    },
+    "contact": {
+        "phone": "+1-571-775-1699x7333",
+        "servicePhone": "800029341"
+    },
+    "birthday": "1997-03-05",
+    "ip": "135.188.194.136",
+    "foo": "bar",
+    "profile": {
+        "about": "About night education sing phone. Policy reality dog poor.",
+        "bio": "Carry wind really law where approach western. Outside field ahead already four. Hour part quality staff science from ago. Along article sister stage you about star."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
